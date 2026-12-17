@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU_PERFIL/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tu@correo.com"><img src="https://img.shields.io/badge/Correo-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+  <a href="https://www.linkedin.com/in/william-galvis-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:wgalvis1228@gmail.com"><img src="https://img.shields.io/badge/Correo-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
   <img src="https://komarev.com/ghpvc/?username=williamgalvisc&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
@@ -14,7 +14,7 @@
 
 Diseño, migro y optimizo sistemas web y cloud para equipos que necesitan operar con precisión y escalar con solidez. Llevo dos años pasando de corregir errores y construir funcionalidades a refactorizar y migrar sistemas completos, respaldar al líder técnico y liderar despliegues a producción.
 
-> Casi todo mi trabajo vive en repositorios privados de la empresa. Este perfil resume el impacto; el detalle profesional completo está en [LinkedIn](https://www.linkedin.com/in/TU_PERFIL/).
+> Casi todo mi trabajo vive en repositorios privados de la empresa. Este perfil resume el impacto; el detalle profesional completo está en [LinkedIn](https://www.linkedin.com/in/william-galvis-dev/).
 
 ## Trayectoria destacada
 
@@ -107,7 +107,7 @@ Activa esto cuando tu cuenta tenga actividad (con repos públicos o contribucion
 
 ## Contacto
 
-<a href="https://www.linkedin.com/in/TU_PERFIL/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:tu@correo.com"><img src="https://img.shields.io/badge/Correo-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+<a href="https://www.linkedin.com/in/william-galvis-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:wgalvis1228@gmail.com"><img src="https://img.shields.io/badge/Correo-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
 
 Disponible para desarrollo backend y full stack, migraciones a Go, arquitecturas serverless en AWS y desarrollo asistido por agentes.
