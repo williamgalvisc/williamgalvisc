@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="William Galvis - Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101f"/>
+      <stop offset="0.55" stop-color="#0a1f38"/>
+      <stop offset="1" stop-color="#0b3350"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7be7ff"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="380" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1000" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .gridmove { animation: gridmove 8s linear infinite; }
+    @keyframes gridmove { from { transform: translate(0,0); } to { transform: translate(40px,40px); } }
+
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { transform: scale(0.9); opacity: .7; } 50% { transform: scale(1.12); opacity: 1; } }
+
+    .spin  { transform-box: fill-box; transform-origin: center; animation: spin 24s linear infinite; }
+    .spinr { transform-box: fill-box; transform-origin: center; animation: spin 16s linear infinite reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .float { animation: float 9s linear infinite backwards; }
+    @keyframes float {
+      0%   { transform: translateY(0);     opacity: 0; }
+      15%  { opacity: .35; }
+      85%  { opacity: .25; }
+      100% { transform: translateY(-260px); opacity: 0; }
+    }
+
+    .user { animation: fadeUp .9s ease-out .1s both; }
+    .name { animation: fadeUp 1s ease-out .35s both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    .line { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 1.2s ease-out .9s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .role { opacity: 0; animation: role 9s ease-in-out infinite; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    @keyframes role {
+      0%   { opacity: 0; transform: translateY(8px); }
+      5%   { opacity: 1; transform: translateY(0); }
+      30%  { opacity: 1; transform: translateY(0); }
+      35%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; }
+    }
+
+    .blink { animation: blink 1s steps(2, start) infinite; }
+    @keyframes blink { to { opacity: 0; } }
+
+    .pill { animation: fadeUp .7s ease-out both; }
+    .p1 { animation-delay: 1.2s; } .p2 { animation-delay: 1.35s; } .p3 { animation-delay: 1.5s; }
+    .p4 { animation-delay: 1.65s; } .p5 { animation-delay: 1.8s; }
+
+    .node { transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+
+    <!-- grid -->
+    <g class="gridmove"><rect x="-40" y="-40" width="1080" height="380" fill="url(#grid)"/></g>
+
+    <!-- glows -->
+    <circle class="pulse" cx="860" cy="150" r="190" fill="url(#glow)"/>
+    <circle class="pulse" cx="80" cy="290" r="150" fill="url(#glow)" opacity="0.5"/>
+
+    <!-- floating code symbols -->
+    <g class="mono" font-size="20" fill="#7be7ff">
+      <text class="float" x="540" y="300" style="animation-delay:0s">{ }</text>
+      <text class="float" x="560" y="300" style="animation-delay:2s">&lt;/&gt;</text>
+      <text class="float" x="640" y="300" style="animation-delay:4s">go</text>
+      <text class="float" x="720" y="300" style="animation-delay:1s">λ</text>
+      <text class="float" x="940" y="300" style="animation-delay:3s">=&gt;</text>
+      <text class="float" x="600" y="300" style="animation-delay:6s">[ ]</text>
+      <text class="float" x="790" y="300" style="animation-delay:5s">&amp;&amp;</text>
+    </g>
+
+    <!-- right: architecture rings -->
+    <g>
+      <circle class="spin" cx="860" cy="150" r="105" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 9"/>
+      <circle class="spinr" cx="860" cy="150" r="70" fill="none" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="14 10"/>
+      <circle cx="860" cy="150" r="38" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1"/>
+      <circle class="pulse" cx="860" cy="150" r="14" fill="#22d3ee"/>
+      <circle cx="860" cy="150" r="5" fill="#07101f"/>
+      <g class="spin"><circle class="node" cx="965" cy="150" r="6" fill="#22d3ee"/><circle class="node" cx="755" cy="150" r="4" fill="#7be7ff"/></g>
+      <g class="spinr"><circle class="node" cx="860" cy="80" r="5" fill="#3b82f6"/><circle class="node" cx="860" cy="220" r="5" fill="#22d3ee"/></g>
+    </g>
+
+    <!-- terminal dots -->
+    <circle cx="40" cy="34" r="5" fill="#ff5f57"/>
+    <circle cx="58" cy="34" r="5" fill="#febc2e"/>
+    <circle cx="76" cy="34" r="5" fill="#28c840"/>
+
+    <!-- username (small, above name) -->
+    <text class="user mono" x="60" y="92" font-size="15" fill="#22d3ee">williamgalvisc@github</text>
+
+    <!-- name -->
+    <text class="name sans" x="58" y="152" font-size="58" font-weight="700" fill="url(#nameGrad)">William Galvis</text>
+    <path class="line" d="M60 170 H380" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- rotating roles -->
+    <text class="mono" x="60" y="208" font-size="22" fill="#22d3ee">$</text>
+    <g class="sans" font-size="22" fill="#cfefff">
+      <text class="role r1" x="86" y="208">Full Stack Developer</text>
+      <text class="role r2" x="86" y="208">Go · AWS Serverless · Migraciones</text>
+      <text class="role r3" x="86" y="208">Desarrollo guiado por specs (SDD)</text>
+    </g>
+
+    <!-- tech pills -->
+    <g class="mono" font-size="13" text-anchor="middle" fill="#7be7ff">
+      <g class="pill p1"><rect x="60"  y="232" width="40"  height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/><text x="80"  y="249">Go</text></g>
+      <g class="pill p2"><rect x="110" y="232" width="48"  height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/><text x="134" y="249">AWS</text></g>
+      <g class="pill p3"><rect x="168" y="232" width="48"  height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/><text x="192" y="249">PHP</text></g>
+      <g class="pill p4"><rect x="226" y="232" width="104" height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/><text x="278" y="249">TypeScript</text></g>
+      <g class="pill p5"><rect x="340" y="232" width="56"  height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/><text x="368" y="249">Rust</text></g>
+    </g>
+
+    <!-- border -->
+    <rect x="0.5" y="0.5" width="999" height="299" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.25"/>
+  </g>
+</svg>
